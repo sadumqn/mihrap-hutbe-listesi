@@ -1,8 +1,15 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-10T09:56:35.452904+00:00",
+  "checkedAt": "2026-12-11T03:46:57.915290+00:00",
   "source": "https://dinhizmetleri.diyanet.gov.tr/kategoriler/yayinlarimiz/hutbeler/t%C3%BCrk%C3%A7e",
   "items": [
+    {
+      "Title": "Rağbetin Sabahında",
+      "Day": "2026-12-11",
+      "Date": "11.12.2026",
+      "Pdf": "https://dinhizmetleri.diyanet.gov.tr/Documents/Ra%C4%9Fbetin%20Sabah%C4%B1nda.pdf",
+      "Audio": ""
+    },
     {
       "Title": "Üç Aylar",
       "Day": "2026-12-04",
