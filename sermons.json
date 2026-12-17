@@ -1,8 +1,15 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T02:44:18.086544+00:00",
+  "checkedAt": "2026-12-17T16:52:50.875962+00:00",
   "source": "https://dinhizmetleri.diyanet.gov.tr/kategoriler/yayinlarimiz/hutbeler/t%C3%BCrk%C3%A7e",
   "items": [
+    {
+      "Title": "Söz Sorumluluğu",
+      "Day": "2026-12-18",
+      "Date": "18.12.2026",
+      "Pdf": "https://dinhizmetleri.diyanet.gov.tr/Documents/S%C3%B6z%20Sorumlulu%C4%9Fu.pdf",
+      "Audio": "https://dinhizmetleri.diyanet.gov.tr/Documents/Sesli%20Hutbe%20(S%C3%B6z%20Sorumlulu%C4%9Fu).mp3"
+    },
     {
       "Title": "Rağbetin Sabahında",
       "Day": "2026-12-11",
