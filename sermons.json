@@ -1,8 +1,15 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T07:11:13.952355+00:00",
+  "checkedAt": "2027-01-01T03:08:16.137180+00:00",
   "source": "https://dinhizmetleri.diyanet.gov.tr/kategoriler/yayinlarimiz/hutbeler/t%C3%BCrk%C3%A7e",
   "items": [
+    {
+      "Title": "İslam Nimeti",
+      "Day": "2027-01-01",
+      "Date": "01.01.2027",
+      "Pdf": "https://dinhizmetleri.diyanet.gov.tr/Documents/%C4%B0slam%20Nimeti.pdf",
+      "Audio": "https://dinhizmetleri.diyanet.gov.tr/Documents/Sesli%20Hutbe%20(%C4%B0slam%20Nimeti).mp3"
+    },
     {
       "Title": "Muhasebe",
       "Day": "2026-12-25",
